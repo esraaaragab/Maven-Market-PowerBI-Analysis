@@ -85,9 +85,5 @@ Actionable Business Insights & Performance Notes
 
 ## 🚀 Strategic Takeaways
 * Top Profit Drivers: Plato products yielded the highest overall profit margin at 63.55%.
-
 * Regional Milestones: Portland hit a major sales milestone, closing December with 1,000+ sales.
-
-* <img width="1920" height="1032" alt="Screenshot 2026-07-18 102323" src="https://github.com/user-attachments/assets/e01ad08c-e144-497b-b15b-1a382f06dbf1" />
-<img width="1920" height="1032" alt="Screenshot 2026-07-18 100957" src="https://github.com/user-attachments/assets/d8d84319-c9d5-4e03-814a-57ab1248772c" />
-Quality Control Flags: High Top product returns doubled in Mexico (from 4 to 8 items), reaching a 1.2% return rate that requires supply chain review.
+* Quality Control Flags: High Top product returns doubled in Mexico (from 4 to 8 items), reaching a 1.2% return rate that requires supply chain review.
