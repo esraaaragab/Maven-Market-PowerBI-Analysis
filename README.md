@@ -64,6 +64,8 @@ DAX measures for executive tracking and visual indicators:
 5. **Revenue Trending:** weekly revenue trend line tracking sales seasonality over the period.
 6. **Performance Notes:** a second report page with the executive findings (e.g., Portland reaching 1,000 sales in December, High Top returns doubling in Mexico, Plato driving the top profit margin at 63.55%).
 
+Bookmarks control what each card and note shows, so the report opens on the summary view and reveals the detail on click.
+
 ---
 
 ## 🔄 BI Development Workflow
